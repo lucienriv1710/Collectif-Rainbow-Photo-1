@@ -1,0 +1,464 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Poppins:wght@300;400;600&display=swap%27');
+ 
+/* RESET GÉNÉRAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ 
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+  background: #000;
+  color: #fff;
+}
+ 
+/* le header et la nav*/
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  z-index: 1000;
+  transition: 0.3s ease;
+}
+ 
+header:hover {
+  background-color: black;
+}
+ 
+header img {
+  height: 60px;
+}
+ 
+nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+ 
+nav a {
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.25rem;
+  transition: color 0.3s ease;
+}
+ 
+nav a:hover {
+  background-color:#9b0bb4;
+}
+ 
+/* L'intro */
+#intro {
+  background: url('./images/urban.jpg') center/cover no-repeat fixed;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  text-align: center;
+  min-height: 100vh;
+  position: relative;
+}
+ 
+#intro::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+ 
+#intro > * {
+  position: relative;
+  z-index: 1;
+}
+ 
+#intro h1 span:nth-child(1) { color: #3ac1ff; }
+#intro h1 span:nth-child(2) { color: #72ff70; }
+#intro h1 span:nth-child(3) { color: #ffcc70; }
+#intro h1 span:nth-child(4) { color: #ff8c42; }
+#intro h1 span:nth-child(5) { color: #ff4e50; }
+ 
+/* section team*/
+#team {
+  background: #000;
+  text-align: center;
+  padding: 6rem 2rem;
+}
+ 
+#team h2 {
+  color: grey;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+ 
+#team .photographer {
+  margin-bottom: 4rem;
+}
+ 
+#team img {
+  width: 90%;
+  max-width: 350px;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+ 
+#team img:hover {
+  transform: scale(1.05);
+}
+ 
+/* section portrait */
+#portraits {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+ 
+#portraits .img-wrapper {
+  background: url('./images/portrait.jpg') center/cover no-repeat fixed;
+}
+ 
+#portraits .wrapper {
+  background: #fff;
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 4rem;
+}
+ 
+#portraits h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+ 
+#portraits p {
+  max-width: 600px;
+  margin-bottom: 1rem;
+}
+ 
+#portraits a {
+  text-decoration: none;
+  border: 1px solid #000;
+  padding: 0.6rem 1.2rem;
+  letter-spacing: 2px;
+  font-size: 0.8rem;
+  color: #000;
+  transition: all 0.3s ease;
+}
+ 
+#portraits a:hover {
+  background: #9b0bb4;
+  color: #fff;
+  border-color: transparent;
+}
+ 
+/* section outdoor */
+#outdoor {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100vw;
+  height: 100vh;
+  margin-top: -100px; /* superposition fluide */
+  z-index: 10;
+}
+ 
+#outdoor .wrapper {
+  background: #000;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 4rem;
+}
+ 
+#outdoor .img-wrapper {
+  background: url('./images/outdoor.jpg') fixed center/cover no-repeat;
+}
+ 
+#outdoor h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+ 
+#outdoor p {
+  max-width: 600px;
+  margin-bottom: 1rem;
+}
+ 
+#outdoor a {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+  padding: 0.6rem 1.2rem;
+  letter-spacing: 2px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+ 
+#outdoor a:hover {
+  background: white;
+  color: black;
+  border-color: transparent;
+}
+ 
+/*section contact */
+#contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+}
+ 
+#contact .img-wrapper {
+  background: url('./images/contact.jpg') fixed center/cover no-repeat;
+}
+ 
+#contact .wrapper {
+  background: #fff;
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 4rem;
+}
+ 
+/* le footer */
+footer {
+  background: #000;
+  color: #888;
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.8rem;
+}
+
+
+
+#team {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+#team img {
+    max-width: 100%;
+    transition: all 200ms ease-in-out;
+}
+
+#team h2 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    font-weight: normal;
+    letter-spacing: 10px;
+    text-align: center;
+    opacity: 0.3;
+}
+/* Carte photographe */
+#team .photographer {
+    width: 300px;
+    min-height: 60vh;
+}
+
+
+
+#team figure {
+    margin: 0;
+}
+
+#team h3 {
+    text-align: center;
+}
+
+#team a {
+    display: block;
+    border: 1px solid #313131;
+    color: #fff;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1em;
+    padding: 10px;
+    text-decoration: none;
+    text-align: center;
+    text-transform: uppercase;
+    transition: all 200ms ease-in-out;
+}
+
+#team .photographer:hover a {
+    border: 1px solid #fff;
+}
+
+
+
+
+.photographer figure {
+position: relative;
+display: inline-block;
+overflow: hidden;
+}
+
+.photographer figure img {
+
+width: 100%;
+height: auto;
+}
+
+
+.photographer figure::after {
+content: "";
+position: absolute;
+inset: 0; 
+background-color: rgba(128, 0, 128, 0.25); 
+opacity: 0;
+transition: opacity 0.3s ease;
+}
+
+
+.photographer figure:hover::after {
+opacity: 0.3;
+background-color: #9b0bb4;
+}
+
+
+
+
+#contact label{
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+ 
+#name.field{
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-color: rgb(145, 145, 145);
+    margin-top: 40px;
+    padding-right: 75%;
+    padding-bottom: 15px;
+}
+ 
+#name.field:hover{
+    background-color: rgb(214, 214, 214);
+    transition: all 0.5s ease;
+}
+ 
+#email.field{
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-color: rgb(145, 145, 145);
+    margin-top: 40px;
+    padding-right: 75%;
+    padding-bottom: 15px;
+}
+ 
+#email.field:hover{
+    background-color: rgb(214, 214, 214);
+    transition: all 0.5s ease;
+}
+ 
+#tel.field{
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-color: rgb(50, 209, 50);
+    margin-top: 40px;
+    padding-right: 75%;
+    padding-bottom: 15px;
+}
+ 
+#tel.field:hover{
+    background-color: rgb(214, 214, 214);
+    transition: all 0.5s ease;
+}
+ 
+#msg.field{
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-color: rgb(145, 145, 145);
+    margin-top: 40px;
+    padding-right: 75%;
+    padding-bottom: 15px;
+}
+ 
+#msg.field:hover{
+    background-color: rgb(214, 214, 214);
+    transition: all 0.5s ease;
+}
+ 
+input[type="checkbox"]:checked{
+    background-color: rgb(157, 54, 197);
+}
+ 
+#contact .button{
+    text-decoration: none;
+    border: 2px solid #000;
+    padding: 0.6rem 1.2rem;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+    color: #000;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: x-small;
+    letter-spacing: 5px;
+    
+}
+ 
+ 
+ 
+#name.field:focus{
+    background-color: rgba(187, 115, 255, 0.103);
+    border-bottom: 2px solid violet;
+    outline: none;
+ 
+}
+#email.field:focus{
+    background-color: rgba(187, 115, 255, 0.103);
+    border-bottom: 2px solid violet;
+    outline: none;
+}
+#msg.field:focus{
+    background-color: rgba(187, 115, 255, 0.103);
+    border-bottom: 2px solid violet;
+    outline: none;
+}
+ 
+#tel.field:focus{
+    outline: none;
+}
+ 
+#name{
+    text-decoration: none;
+}
+#contact .button:hover{
+    background: rgb(157, 54, 197);
+    color: #fff;
+    border-color: transparent;
+}
+footer{
+    color: #000;
+    text-align: center;
+    background-color: rgb(138, 77, 175);
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-size: 15px;
+}
